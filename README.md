@@ -12,7 +12,7 @@ Python, FastAPI, React, TypeScript, PostgreSQL, Docker
 IDE de desktop para o Senior HCM, construída sobre o Code - OSS, com o Claude Code integrado por um servidor MCP próprio.<br>
 TypeScript, Node.js, Python, Electron
 
-O código é privado; posso apresentar os projetos em uma conversa. Desenvolvo com apoio de IA (Claude Code) e testes automatizados.
+O código é privado; posso apresentar os projetos em uma conversa.
 
 ## Contato
 
