@@ -1,6 +1,6 @@
 # Yan Santos
 
-Desenvolvedor back-end em Jaraguá do Sul, SC. Python, FastAPI, SQL e PostgreSQL. IA aplicada com LLM e MCP.
+Desenvolvedor full stack em Jaraguá do Sul, SC. Python, TypeScript, React e SQL. IA aplicada com LLM e MCP.
 
 ## Projetos
 
